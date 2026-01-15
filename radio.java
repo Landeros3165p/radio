@@ -10,7 +10,7 @@ public class radio {
         
 
         System.out.print("ingresa el radio");
-        double radio = scanner.nextDouble();
+        
         resultado = PI * radio * radio ;
 
         System.out.print("area es:"+ resultado);
